@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #82fc9c;
+  color: #000000;
+}
+
+header {
+  background: #008080;
+  color: white;
+  padding: 1rem 0;
+  text-align: center;
+}
+.logo {
+  display: block;
+  margin: 0 auto 10px;
+}
+nav {
+  background: #090c0c;
+  display: flex;
+  justify-content: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 1rem;
+  transition: background 0.3s;
+}
+nav a:hover {
+  background: #006666;
+}
+
+section {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  color: #008080;
+  margin-bottom: 1rem;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  background: white;
+  flex: 1 1 300px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 1rem;
+}
+
+footer {
+  background: #000000;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 20px;
+}
